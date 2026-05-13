@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fruit Catch Deluxe</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="game-container">
+
+  <!-- START -->
+  <div id="startScreen" class="screen">
+    <h1 class="title">🍓 Fruit Catch</h1>
+
+    <p class="subtitle">
+      Tangkap buah sebanyak mungkin!
+    </p>
+
+    <button id="startBtn">
+      🎮 MULAI
+    </button>
+  </div>
+
+  <!-- GAME OVER -->
+  <div id="gameOverScreen" class="screen hidden">
+    <h1 class="title">💀 Game Over</h1>
+
+    <p class="subtitle">
+      Skor Kamu:
+      <span id="finalScore">0</span>
+    </p>
+
+    <button onclick="startGame()">
+      🔄 Main Lagi
+    </button>
+  </div>
+
+  <!-- HUD -->
+  <div class="hud">
+
+    <div class="card">
+      🏆 <span id="score">0</span>
+    </div>
+
+    <div class="card">
+      ❤️ <span id="lives">3</span>
+    </div>
+
+  </div>
+
+  <!-- GAME AREA -->
+  <div id="gameArea">
+
+    <div id="basket">
+      🧺
+    </div>
+
+    <!-- MOBILE BUTTON -->
+    <div class="mobile-controls">
+
+      <button class="control-btn" id="leftBtn">
+        ⬅️
+      </button>
+
+      <button class="control-btn" id="rightBtn">
+        ➡️
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
